@@ -1,0 +1,149 @@
+locale	country_code	feature_scope	written_form	candidate	scope_policy	source_url	note
+en-CA	CA	province_or_territory	Alberta	Alta.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	British Columbia	B.C.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Manitoba	Man.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	New Brunswick	N.B.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Newfoundland and Labrador	N.L.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Northwest Territories	N.W.T.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Nova Scotia	N.S.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Ontario	Ont.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Prince Edward Island	P.E.I.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Quebec	Que.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Saskatchewan	Sask.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Yukon	Yk.	print_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	traditional
+en-CA	CA	province_or_territory	Alberta	AB	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	British Columbia	BC	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Manitoba	MB	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	New Brunswick	NB	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Newfoundland and Labrador	NL	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Northwest Territories	NT	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Nova Scotia	NS	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Nunavut	NU	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Ontario	ON	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Prince Edward Island	PE	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Quebec	QC	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Saskatchewan	SK	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	province_or_territory	Yukon	YT	postal_opt_in	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-canadian-provinces-and-territories	postal; confirmed Canada only
+en-CA	CA	proper_name	Mount		protect_full	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-geographical-names	proper-name element; preserve official form
+en-CA	CA	proper_name	Saint		protect_full	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-geographical-names	proper-name element; preserve official form
+en-CA	CA	proper_name	Point		protect_full	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-geographical-names	proper-name element; preserve official form
+en-CA	CA	proper_name	Island		protect_full	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-geographical-names	proper-name element; preserve official form
+en-CA	CA	proper_name	Port		protect_full	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-geographical-names	proper-name element; preserve official form
+en-CA	CA	proper_name	North		protect_full	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-geographical-names	proper-name element; preserve official form
+en-CA	CA	proper_name	Fort		protect_full	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-geographical-names	proper-name element; preserve official form
+en-CA	CA	proper_name	County		protect_full	https://our-languages.canada.ca/en/writing-tips-plus/abbreviations-geographical-names	proper-name element; preserve official form
+en-US	US	state_or_district	Alabama	AL	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Alaska	AK	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Arizona	AZ	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Arkansas	AR	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	California	CA	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Colorado	CO	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Connecticut	CT	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Delaware	DE	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	District of Columbia	DC	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Florida	FL	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Georgia	GA	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Hawaii	HI	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Idaho	ID	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Illinois	IL	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Indiana	IN	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Iowa	IA	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Kansas	KS	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Kentucky	KY	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Louisiana	LA	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Maine	ME	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Maryland	MD	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Massachusetts	MA	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Michigan	MI	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Minnesota	MN	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Mississippi	MS	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Missouri	MO	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Montana	MT	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Nebraska	NE	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Nevada	NV	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	New Hampshire	NH	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	New Jersey	NJ	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	New Mexico	NM	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	New York	NY	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	North Carolina	NC	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	North Dakota	ND	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Ohio	OH	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Oklahoma	OK	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Oregon	OR	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Pennsylvania	PA	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Rhode Island	RI	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	South Carolina	SC	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	South Dakota	SD	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Tennessee	TN	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Texas	TX	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Utah	UT	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Vermont	VT	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Virginia	VA	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Washington	WA	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	West Virginia	WV	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Wisconsin	WI	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	state_or_district	Wyoming	WY	postal_opt_in	https://pe.usps.com/text/pub28/pub28apb.htm	keep country context; not a generic country code
+en-US	US	map_generic	Mount	Mt	historical_map_review	https://pubs.usgs.gov/bul/0788e/report.pdf#page=186	
+en-US	US	map_generic	Mountain	Mtn	historical_map_review	https://pubs.usgs.gov/bul/0788e/report.pdf#page=186	
+en-US	US	map_generic	Creek	Cr	historical_map_review	https://pubs.usgs.gov/bul/0788e/report.pdf#page=186	
+en-US	US	map_generic	Range;river;run	R	blocked_collision	https://pubs.usgs.gov/bul/0788e/report.pdf#page=186	
+en-ZA	ZA	province	Western Cape	WC	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	
+en-ZA	ZA	province	Eastern Cape	EC	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	
+en-ZA	ZA	province	Northern Cape	NC	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	
+en-ZA	ZA	province	Free State	FS	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	
+en-ZA	ZA	province	KwaZulu-Natal	KZN	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	
+en-ZA	ZA	province	North West	NW	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	
+en-ZA	ZA	province	Gauteng	GP	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	other editions use GT
+en-ZA	ZA	province	Mpumalanga	MP	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	
+en-ZA	ZA	province	Limpopo	LP	census_style_review	https://census.statssa.gov.za/assets/documents/2022/P03014_Census_2022_Statistical_Release.pdf#page=40	
+en-ZA	ZA	historic_province	Cape	C	historical_search_only	https://www.statssa.gov.za/publications/SAStatistics/SAStatistics2015.pdf#page=6	
+en-ZA	ZA	historic_province	Natal	N	historical_search_only	https://www.statssa.gov.za/publications/SAStatistics/SAStatistics2015.pdf#page=6	
+en-ZA	ZA	historic_province	Orange Free State	OFS	historical_search_only	https://www.statssa.gov.za/publications/SAStatistics/SAStatistics2015.pdf#page=6	
+en-ZA	ZA	historic_province	Transvaal	T	historical_search_only	https://www.statssa.gov.za/publications/SAStatistics/SAStatistics2015.pdf#page=6	
+ms-MY	MY	typed_generic	Bukit	Bkt.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Batu	Bt.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Gunung	G.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Sungai	Sg.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Tanjung	Tg.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Teluk	Tlk.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Kampung	Kg.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Kepulauan	Kep.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Hutan Rizab	H.R.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Lembah	Lmbh.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Muara	Mu.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Permatang	Pmtg.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Taman	Tmn.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Parit	Pt.	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	not English Point
+ms-MY	MY	typed_generic	Utara	U	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Timur	T	topographic_style_review	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	
+ms-MY	MY	typed_generic	Pulau;anak pulau	P.	blocked_collision	https://www.jupem.gov.my/storage/upload/pdf/Guidelines-for-Determination-of-Geographical-Names-Malaysia-Third-Edition-%281%29-1759887709.pdf#page=57	island vs islet
+vi-VN	VN	typed_generic	Sông	Sg.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Suối	S.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Núi	N.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Dãy núi	DN.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Đảo	Đ.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Quần đảo	QĐ.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Vịnh	V.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Vườn Quốc gia	VQG.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Khu bảo tồn thiên nhiên	KBTTN.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Phường	Phg.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Thành phố	TP.	topographic_style_review	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Hòn;Huổi;Hoay;Huyện	H.	blocked_collision	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Biển;Bản;buôn	B.	blocked_collision	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	typed_generic	Bán đảo;Bưu điện	BĐ.	blocked_collision	https://cdn.haiphong.gov.vn/gov-hpg/6781/tintuc/2026/2/95-vbhn-bnnmt639065056436094256.pdf#page=51	
+vi-VN	VN	administrative_generic	Thị xã	TX.	historic_standard_review	https://phapdien.moj.gov.vn/qt/tintuc/Pages/nghien-cuu-trao-doi.aspx?ItemID=342	removed from specific consolidated topo standard effective 2025-07-01; keep in original labels
+vi-VN	VN	administrative_generic	Thị trấn	TT.	historic_standard_review	https://phapdien.moj.gov.vn/qt/tintuc/Pages/nghien-cuu-trao-doi.aspx?ItemID=342	removed from specific consolidated topo standard effective 2025-07-01; keep in original labels
+vi-VN	VN	administrative_generic	Quận	Q.	historic_standard_review	https://phapdien.moj.gov.vn/qt/tintuc/Pages/nghien-cuu-trao-doi.aspx?ItemID=342	removed from specific consolidated topo standard effective 2025-07-01; keep in original labels
+vi-VN	VN	administrative_generic	Huyện	H.	historic_standard_review	https://phapdien.moj.gov.vn/qt/tintuc/Pages/nghien-cuu-trao-doi.aspx?ItemID=342	removed from specific consolidated topo standard effective 2025-07-01; keep in original labels
+th-TH	TH	administrative_generic	จังหวัด	จ.	typed_review	https://dltv.ac.th/utils/files/download/5010#page=56	
+th-TH	TH	administrative_generic	อำเภอ	อ.	typed_review	https://dltv.ac.th/utils/files/download/5010#page=56	
+th-TH	TH	administrative_generic	ตำบล	ต.	typed_review	https://dltv.ac.th/utils/files/download/5010#page=56	
+th-TH	TH	administrative_generic	หมู่บ้าน	ม.	typed_review	https://dltv.ac.th/utils/files/download/5010#page=56	
+th-TH	TH	administrative_generic	ถนน	ถ.	typed_review	https://dltv.ac.th/utils/files/download/5010#page=56	
+es-MX	MX	mountain_generic	Cerro	C.	topographic_style_review	https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825199296.pdf#page=40	only if relief context confirmed
+zh-TW	TW	street_generic	大道	Blvd.	translation_style_review	https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060113	
+zh-TW	TW	street_generic	路	Rd.	translation_style_review	https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060113	
+zh-TW	TW	street_generic	街	St.	translation_style_review	https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060113	Street only
+zh-TW	TW	street_generic	巷	Ln.	translation_style_review	https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060113	
+fr-DZ	DZ	proper_name	Oued		protect_full	https://unstats.un.org/unsd/geoinfo/ungegn/docs/20th-gegn-docs/20th_gegn_WP78.pdf	named feature
+fr-DZ	DZ	proper_name	Djebel		protect_full	https://unstats.un.org/unsd/geoinfo/ungegn/docs/20th-gegn-docs/20th_gegn_WP78.pdf	named feature

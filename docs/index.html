@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Specimen Locality Expander v0.2 デモ（ローカル完結）</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "specimen-locale-rules-data": "./vendor/specimen-locale-rules-data/index.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Specimen Locality Expander v0.2</h1><p>Compare E03 (CA alone) with E02 (US context). Review possible meanings while preserving the original label. No coordinates or uploads.</p><a href="https://github.com/mush-dot-com/specimen-locality-expander">GitHub</a> · <a href="https://mush-dot-com.github.io/specimen-locale-rules-data/">Browse rules</a>
+      <p class="subtitle">標本ラベルの略語 → 本来の地名候補・判断理由（オフライン完結デモ）</p>
+      <div class="disclaimer" role="note">
+        <strong>注意：</strong>候補が 1 件だけでも自動確定はしません。曖昧・衝突・旧規格・国情報不足の略語は複数候補と警告付きで返します。
+        座標の推定・外部 API 送信・リモートフォントは一切使いません。
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel" aria-labelledby="presets-heading">
+        <h2 id="presets-heading">Try a sample · サンプル</h2>
+        <div id="preset-buttons" class="preset-grid"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="form-heading">
+        <h2 id="form-heading">展開入力</h2>
+        <form id="expand-form" novalidate>
+          <div class="field-full">
+            <label for="verbatim-locality">略語入りラベル原文（<code>verbatimLocality</code>）</label>
+            <textarea
+              id="verbatim-locality"
+              rows="2"
+              placeholder="例: JP: Shizuoka, Mt. Fuji, N trailhead / H. Kon Plông"
+            ></textarea>
+          </div>
+          <div class="field-row">
+            <div>
+              <label for="country-code">国コード（<code>countryCode</code>・任意）</label>
+              <input id="country-code" type="text" placeholder="例: JP, US, CA, MY, VN, ZA, TH, MX" />
+            </div>
+            <div>
+              <label for="feature-type">地物種別ヒント（<code>featureType</code>・任意）</label>
+              <select id="feature-type">
+                <option value="">指定なし</option>
+                <option value="mountain">mountain（山）</option>
+                <option value="river">river（河川）</option>
+                <option value="island">island（島）</option>
+                <option value="locality">locality（地域・地点）</option>
+                <option value="municipality">municipality（自治体）</option>
+                <option value="other">other（その他）</option>
+              </select>
+            </div>
+            <div>
+              <label for="limit-input">表示上限（<code>limit</code>: 1–50、既定 20）</label>
+              <input id="limit-input" type="text" placeholder="20" />
+            </div>
+          </div>
+          <div class="actions">
+            <button type="submit" class="primary">Expand · 展開候補を見る</button>
+            <button type="button" id="clear-btn" class="secondary">Clear · クリア</button>
+            <span id="engine-status" class="helper">ルール読込中...</span>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="result-heading">
+        <div class="result-head">
+          <h2 id="result-heading">展開結果</h2>
+          <span id="ruleset-version" class="meta-chip">ruleset: -</span>
+        </div>
+        <p class="helper">
+          元の文字列（<code>verbatimLocality</code>）は変更されません。候補をクリックしても採集地は確定・保存されません。
+        </p>
+
+        <div id="summary-box" class="summary-grid" hidden>
+          <div class="summary-card">
+            <h3>原文（変更なし）</h3>
+            <pre id="out-verbatim" class="verbatim-box"></pre>
+          </div>
+          <div class="summary-card">
+            <h3>判定・件数・警告</h3>
+            <dl class="kv">
+              <dt>status</dt>
+              <dd><span id="out-status" class="badge"></span></dd>
+              <dt>表示件数 / 総件数</dt>
+              <dd><strong id="out-counts"></strong></dd>
+              <dt>warnings</dt>
+              <dd><div id="out-warnings" class="chip-list"></div></dd>
+            </dl>
+          </div>
+        </div>
+
+        <div id="candidates-list" class="card-list"></div>
+      </section>
+    <a href="./licenses.txt">Licenses</a></main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
