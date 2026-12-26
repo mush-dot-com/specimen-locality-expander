@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Include the linked quickstart example in the package and test README links.
+
 ## 0.2.0 (2026-12-21)
 - Replaced row-number rule IDs with order-independent stable `ruleId`s from `specimen-locale-rules-data` (`0.2.0`). Built-in rule IDs unchanged.
 - Added exact UTF-16 half-open `[start, end)` offsets inside `TokenReplacement` referencing the original `verbatimLocality` (verified across whitespace, repeated tokens, emoji, and combining marks).

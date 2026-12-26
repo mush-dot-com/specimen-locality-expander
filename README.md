@@ -14,7 +14,7 @@ Install from the GitHub release in your project.
 [Open the runnable example / 実行用サンプル](examples/quickstart.mjs)
 
 ```sh
-npm install https://github.com/mush-dot-com/specimen-locality-expander/releases/download/v0.2.0/specimen-locality-expander-0.2.0.tgz
+npm install https://github.com/mush-dot-com/specimen-locality-expander/releases/download/v0.2.1/specimen-locality-expander-0.2.1.tgz
 ```
 
 Save as `example.mjs` and run `node example.mjs` after installing in an empty project.<br>
